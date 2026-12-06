@@ -76,7 +76,7 @@ http://localhost:3000/docs
 
 
 ## Sub-projects
-- https://github.com/cpietsch/vikus-docker-frontend/ (svelte)
+- https://github.com/vikusviewer/vikus-docker-frontend/ (svelte)
 - https://github.com/vikusviewer/vikus-viewer
 
 ## Requirements
